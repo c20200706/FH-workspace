@@ -1,0 +1,94 @@
+{
+  "per_dataset": {
+    "Denoise": {
+      "counts": {
+        "Building": 15,
+        "Other": 225,
+        "Animal": 18,
+        "Crowd": 26,
+        "Furniture": 16
+      },
+      "percentages": {
+        "Building": 5.0,
+        "Other": 75.0,
+        "Animal": 6.0,
+        "Crowd": 8.7,
+        "Furniture": 5.3
+      },
+      "total": 300
+    },
+    "Derain": {
+      "counts": {
+        "Other": 128,
+        "Animal": 46,
+        "Crowd": 9,
+        "Furniture": 14,
+        "Building": 3
+      },
+      "percentages": {
+        "Other": 64.0,
+        "Animal": 23.0,
+        "Crowd": 4.5,
+        "Furniture": 7.0,
+        "Building": 1.5
+      },
+      "total": 200
+    },
+    "Dehaze": {
+      "counts": {
+        "Other": 255,
+        "Building": 23,
+        "Crowd": 18,
+        "Furniture": 4
+      },
+      "percentages": {
+        "Other": 85.0,
+        "Building": 7.7,
+        "Crowd": 6.0,
+        "Furniture": 1.3
+      },
+      "total": 300
+    },
+    "Deblur": {
+      "counts": {
+        "Animal": 5,
+        "Other": 222,
+        "Crowd": 31,
+        "Furniture": 25,
+        "Building": 17
+      },
+      "percentages": {
+        "Animal": 1.7,
+        "Other": 74.0,
+        "Crowd": 10.3,
+        "Furniture": 8.3,
+        "Building": 5.7
+      },
+      "total": 300
+    },
+    "Lowlight": {
+      "counts": {
+        "Other": 258,
+        "Furniture": 12,
+        "Crowd": 13,
+        "Building": 13,
+        "Animal": 4
+      },
+      "percentages": {
+        "Other": 86.0,
+        "Furniture": 4.0,
+        "Crowd": 4.3,
+        "Building": 4.3,
+        "Animal": 1.3
+      },
+      "total": 300
+    }
+  },
+  "overall": {
+    "Building": 5.1,
+    "Other": 77.7,
+    "Animal": 5.2,
+    "Crowd": 6.9,
+    "Furniture": 5.1
+  }
+}

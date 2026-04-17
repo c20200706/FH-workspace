@@ -1,0 +1,25 @@
+# Python 缓存
+__pycache__/
+*.py[cod]
+
+# 虚拟环境
+venv/
+.env
+
+# 深度学习模型权重与日志
+*.pth
+*.pt
+*.ckpt
+logs/
+runs/
+wandb/
+
+# 数据集
+data/
+*.csv
+*.jsonl
+*.h5
+
+# IDE 配置文件
+.vscode/
+.idea/
